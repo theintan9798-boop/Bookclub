@@ -1,0 +1,19 @@
+{
+  "name": "books-and-friends",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @bookclub/web",
+    "build": "npm run build -w @bookclub/web",
+    "db:push": "npx supabase db push",
+    "db:seed": "echo 'Copy supabase/seed.sql into Supabase SQL Editor and Run. See SEED_DATA.md'",
+    "db:types": "npx supabase gen types typescript --project-id fxjnbqsurmbijynfswmg > packages/core/src/database.types.ts"
+  },
+  "devDependencies": {
+    "supabase": "^2.22.4",
+    "typescript": "^5.8.3"
+  }
+}
